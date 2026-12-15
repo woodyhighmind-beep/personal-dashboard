@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /shared-dashboard/{document} {
+      // Public dashboard mode: anyone can read/write. Do not store sensitive data.
+      allow read, write: if document == 'main';
+    }
+  }
+}
