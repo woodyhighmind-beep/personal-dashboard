@@ -8,3 +8,5 @@ window.RUANG_FIREBASE_CONFIG = {
   appId: '1:865441572401:web:1e48de05906b2d96061710',
   measurementId: 'G-B9MQSYYEHZ'
 };
+// Email akun bersama di Firebase Authentication. Login layar hanya meminta password.
+window.RUANG_SHARED_ACCOUNT_EMAIL = 'woodyhighmind@gmail.com';
